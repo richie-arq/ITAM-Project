@@ -1,0 +1,33 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "Bash(tree:*)",
+      "Bash(docker --version:*)",
+      "Bash(docker-compose:*)",
+      "Bash(cat:*)",
+      "Bash(docker system prune:*)",
+      "Bash(timeout 120 docker-compose up:*)",
+      "Bash(timeout 180 docker-compose up:*)",
+      "Bash(timeout 300 docker-compose up:*)",
+      "Bash(curl:*)",
+      "Bash(docker rmi:*)",
+      "Bash(npm install:*)",
+      "Bash(npm run build:*)",
+      "Bash(/tmp/final_test.sh)",
+      "Bash(/tmp/test_create.sh:*)",
+      "Bash(TOKEN=\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzIiwiZW1haWwiOiJ0ZXN0dXNlckBleGFtcGxlLmNvbSIsImV4cCI6MTc2NDIyNjk3OX0.4addT4CAEAv52i2o4BaDpIxj4GuKx6VNiu17Q9l91y0\")",
+      "Bash(python3:*)",
+      "Bash(docker image rm:*)",
+      "Bash(bash:*)",
+      "Bash(docker cp:*)",
+      "Bash(alembic revision:*)",
+      "Bash(docker exec:*)",
+      "Bash(docker logs:*)",
+      "Bash(dir:*)",
+      "Bash(cp:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
